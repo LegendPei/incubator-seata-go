@@ -64,6 +64,7 @@ type NacosConfig struct {
 	ServerAddr  string `yaml:"server-addr" json:"server-addr" koanf:"server-addr"`
 	Group       string `yaml:"group" json:"group" koanf:"group"`
 	Namespace   string `yaml:"namespace" json:"namespace" koanf:"namespace"`
+	Cluster     string `yaml:"cluster" json:"cluster" koanf:"cluster"`
 	Username    string `yaml:"username" json:"username" koanf:"username"`
 	Password    string `yaml:"password" json:"password" koanf:"password"`
 	AccessKey   string `yaml:"access-key" json:"access-key" koanf:"access-key"`
@@ -75,6 +76,7 @@ func (cfg *NacosConfig) RegisterFlagsWithPrefix(prefix string, f *flag.FlagSet) 
 	f.StringVar(&cfg.ServerAddr, prefix+".server-addr", "", "The server address of registry.")
 	f.StringVar(&cfg.Group, prefix+".group", "SEATA_GROUP", "The group of registry.")
 	f.StringVar(&cfg.Namespace, prefix+".namespace", "", "The namespace of registry.")
+	f.StringVar(&cfg.Cluster, prefix+".cluster", "default", "The cluster of registry.")
 	f.StringVar(&cfg.Username, prefix+".username", "", "The username of registry.")
 	f.StringVar(&cfg.Password, prefix+".password", "", "The password of registry.")
 	f.StringVar(&cfg.AccessKey, prefix+".access-key", "", "The access key of registry.")

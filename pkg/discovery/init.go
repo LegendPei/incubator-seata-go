@@ -36,7 +36,7 @@ func InitRegistry(serviceConfig *ServiceConfig, registryConfig *RegistryConfig) 
 		//init etcd registry
 		registryService = newEtcdRegistryService(serviceConfig, &registryConfig.Etcd3)
 	case NACOS:
-		//TODO: init nacos registry
+		registryService = newNacosRegistryService(serviceConfig, &registryConfig.Nacos)
 	case EUREKA:
 		//TODO: init eureka registry
 	case REDIS:
