@@ -40,7 +40,7 @@ func main() {
 		}
 	}
 
-	// 等待 30 秒，期间可以在 Nacos 控制台增删实例
+	// 等待 5 秒，期间可以在 Nacos 控制台增删实例
 	fmt.Println("\n等待 5 秒，请在 Nacos 控制台增删实例观察变化")
 	time.Sleep(5 * time.Second)
 
